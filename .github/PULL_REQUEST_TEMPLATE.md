@@ -6,4 +6,4 @@ Fixes #<!-- issue number; pull requests need an agreed issue labelled `pr welcom
 
 - [ ] The issue carries the label `pr welcome`
 - [ ] Tests added or updated; PHPUnit and PHPStan green
-- [ ] `CHANGELOG.md` entry under `[Unreleased]`
+- [ ] "What changes" says what users of the package notice

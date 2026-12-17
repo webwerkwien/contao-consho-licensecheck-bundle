@@ -32,7 +32,7 @@ Pull requests without such an issue are closed with a short note, so that nobody
   ```
 
 - Code, comments and commit messages in English
-- An entry in `CHANGELOG.md` under `[Unreleased]` that says what changes for users of the package
+- A note in the pull request on what changes for users of the package; the CHANGELOG entry is written at release
 
 ## Licence
 
